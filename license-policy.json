@@ -1,0 +1,13 @@
+{
+  "schema": "commercial-crm-license-policy.v1",
+  "overrides": {
+    "composer:prettus/laravel-validation@1.8.0": {
+      "licenses": [
+        "MIT"
+      ],
+      "evidence_path": "vendor/prettus/laravel-validation/LICENSE.md",
+      "evidence_sha256": "bac1f8a641f62d7b86100518cdc93b288e6e23f2f3a47b2974729e04cd898a8e",
+      "source_reference": "e219ceb92eb40edb6e1900121b89f4ffbef121f9"
+    }
+  }
+}

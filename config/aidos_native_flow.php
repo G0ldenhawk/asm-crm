@@ -1,0 +1,2 @@
+<?php
+return ['enabled'=>false,'staging'=>false,'cutover_at'=>env('ASM_CUTOVER_AT'),'account_identity_sha256'=>env('ASM_ACCOUNT_SHA256'), 'first_contact_sent_reconcile_from'=>['investment'=>env('ASM_CUTOVER_AT')], 'stage_skip_from'=>env('ASM_CUTOVER_AT'), 'first_message_from'=>env('ASM_CUTOVER_AT'), 'consulting_policy_from'=>env('ASM_CUTOVER_AT'), 'decision_from'=>env('ASM_CUTOVER_AT'), 'automatic_from'=>env('ASM_CUTOVER_AT')];
